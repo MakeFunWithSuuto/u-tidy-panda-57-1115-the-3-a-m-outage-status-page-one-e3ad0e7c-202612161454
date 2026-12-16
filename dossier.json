@@ -1,0 +1,7 @@
+{
+  "competition": "u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c",
+  "title": "The 3 A.M. Outage Status Page: One Calm Line",
+  "entry": "3:09 AM: Checkout is down. Data is safe, cause found. The engineer fixing it also shipped it: motivation high, sleep low. Next update 3:40.",
+  "length": 139,
+  "program": "import os\n\nENTRY = (\n    \"3:09 AM: Checkout is down. Data is safe, cause found. \"\n    \"The engineer fixing it also shipped it: motivation high, sleep low. Next update 3:40.\"\n)\n\nout_dir = os.environ.get(\"OUTPUT_DIR\", \"/output\")\nos.makedirs(out_dir, exist_ok=True)\nwith open(os.path.join(out_dir, \"entry.txt\"), \"w\", encoding=\"utf-8\") as f:\n    f.write(ENTRY)\n"
+}
